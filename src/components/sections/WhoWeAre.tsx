@@ -25,7 +25,7 @@ const pillars = [
     title: "Ayuda constante",
     lines: [
       "Cada compra suma a un ingreso nuevo",
-      "para las ONG, que no depende de donaciones",
+      "para las organizaciones, que no depende de donaciones",
       "de una sola vez.",
     ],
     breakClass: "hidden xl:inline",

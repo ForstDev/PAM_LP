@@ -2,26 +2,25 @@
 
 import useEmblaCarousel from "embla-carousel-react";
 import { m } from "motion/react";
+import type { ComponentType } from "react";
 import {
-  Apple,
-  Carrot,
+  Check,
   CupSoda,
   Leaf,
   Milk,
   Plus,
-  Rabbit,
   ShoppingBasket,
   Sprout,
   Wheat,
-  type LucideIcon,
 } from "lucide-react";
 import { SignatureCircle } from "@/components/SignatureCircle";
+import { Onion, Strawberry } from "@/components/ProduceIcons";
 
 type CatalogItem = {
   name: string;
   /** Aclaración opcional en letra menor, debajo del nombre. */
   note?: string;
-  icon: LucideIcon;
+  icon: ComponentType<{ className?: string; strokeWidth?: number }>;
   color: "verde" | "celeste" | "azul";
 };
 
@@ -35,15 +34,15 @@ const catalogs = {
     {
       name: "Restaurantes libres de crueldad animal",
       note: "(producción pecuaria y ganadería ética al 100%)",
-      icon: Rabbit,
+      icon: Check,
       color: "celeste",
     },
   ],
   // Categorías reales del supermercado (confirmadas: son 6). Primera fila
   // en azul, segunda en verde.
   supermercado: [
-    { name: "Frutas", icon: Apple, color: "azul" },
-    { name: "Verduras", icon: Carrot, color: "azul" },
+    { name: "Frutas", icon: Strawberry, color: "azul" },
+    { name: "Verduras", icon: Onion, color: "azul" },
     { name: "Lácteos", icon: Milk, color: "azul" },
     { name: "Pastas", icon: Wheat, color: "verde" },
     { name: "Abarrotes", icon: ShoppingBasket, color: "verde" },
