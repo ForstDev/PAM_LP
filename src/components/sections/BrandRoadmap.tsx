@@ -14,7 +14,6 @@ type Channel = {
 
 type Phase = {
   label: string;
-  status: string;
   /** La fase en marcha: tarjeta verde, punto que late y canales lado a lado. */
   current: boolean;
   channels: Channel[];
@@ -25,7 +24,6 @@ type Phase = {
 const phases: Phase[] = [
   {
     label: "Fase 1",
-    status: "Llega en noviembre",
     current: true,
     channels: [
       {
@@ -42,7 +40,6 @@ const phases: Phase[] = [
   },
   {
     label: "Fase 2",
-    status: "Próximamente",
     current: false,
     channels: [
       {
@@ -56,7 +53,6 @@ const phases: Phase[] = [
   },
   {
     label: "Fase 3",
-    status: "Más adelante",
     current: false,
     channels: [
       {
@@ -190,17 +186,9 @@ export function BrandRoadmap() {
                     : "bg-white p-6 shadow-sm shadow-azul/10 ring-1 ring-celeste sm:p-7"
                 }`}
               >
-                <span
-                  className={`inline-flex w-fit items-center rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-foreground ${
-                    current ? "bg-white" : "ring-1 ring-celeste"
-                  }`}
-                >
-                  {phase.status}
-                </span>
-
                 {current ? (
                   // Fase activa: un canal por tarjeta interna, lado a lado.
-                  <div className="mt-5 grid flex-1 gap-4 sm:grid-cols-2">
+                  <div className="grid flex-1 gap-4 sm:grid-cols-2">
                     {phase.channels.map((channel) => (
                       <div
                         key={channel.name}
@@ -211,7 +199,7 @@ export function BrandRoadmap() {
                     ))}
                   </div>
                 ) : (
-                  <div className="mt-4 flex flex-1 flex-col">
+                  <div className="flex flex-1 flex-col">
                     {phase.channels.map((channel) => (
                       <ChannelBody key={channel.name} channel={channel} />
                     ))}

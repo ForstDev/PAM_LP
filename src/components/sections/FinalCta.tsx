@@ -28,8 +28,8 @@ export function FinalCta() {
 
           <Reveal delay={0.1} className="lg:justify-self-end">
             <p className="max-w-[60ch] text-pretty text-lg leading-relaxed text-foreground">
-              MÁS es un movimiento cultural humanitario que nace del amor y de
-              las enseñanzas de Margot Del Pino, quien nos dejó en 2026. Fue una
+              MÁS es un movimiento cultural humanitario que nace del amor de
+              madre y de las enseñanzas de Margot Del Pino, quien nos dejó en 2026. Fue una
               mujer que vivió desde la compasión y la generosidad, y su legado
               sigue guiando cada paso que&nbsp;damos.
             </p>
