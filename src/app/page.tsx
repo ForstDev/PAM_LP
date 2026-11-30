@@ -6,7 +6,9 @@ import { IssuesSection } from "@/components/sections/IssuesSection";
 import { DonationTypes } from "@/components/sections/DonationTypes";
 import { CatalogSection } from "@/components/sections/CatalogSection";
 import { NgoSection } from "@/components/sections/NgoSection";
-import { FinalCta } from "@/components/sections/FinalCta";
+// Oculto temporalmente (rebranding de MÁS). Para volver a mostrarlo, descomentar
+// este import y el <FinalCta /> de abajo.
+// import { FinalCta } from "@/components/sections/FinalCta";
 
 export default function Home() {
   return (
@@ -19,7 +21,7 @@ export default function Home() {
         <IssuesSection />
         <DonationTypes />
         <NgoSection />
-        <FinalCta />
+        {/* <FinalCta /> */}
       </main>
       <Footer />
     </>
