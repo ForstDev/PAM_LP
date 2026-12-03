@@ -37,8 +37,8 @@ const pillars = [
     color: "azul" as const,
     title: "Ayudar no tiene partido",
     lines: [
-      "Somos parte de MÁS, un movimiento cultural humanitario de ciudadanos independientes,",
-      "no político ni partidario.",
+      "Somos parte de MÁS, un espacio digital, nuestro objetivo principal es hacer que nuestras acciones del día a día ayuden a otros.",
+      "No político ni partidario.",
     ],
     breakClass: "hidden xl:inline",
   },
@@ -86,7 +86,7 @@ export function WhoWeAre() {
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-foreground">
             Somos AyudemosMás, un espacio digital, y el proyecto benéfico motor
-            de MÁS: Un movimiento cultural humanitario. Nacimos para hacer que nuestras acciones del día a día
+            de MÁS. Nacimos para hacer que nuestras acciones del día a día
             ayuden a otros.
           </p>
           <p className="mt-5 max-w-[60ch] border-l-4 border-verde pl-4 text-lg font-semibold leading-relaxed text-foreground">
