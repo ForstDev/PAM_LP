@@ -54,17 +54,17 @@ const socialGroups: { title: string; links: Social[] }[] = [
     ],
   },
   {
-    title: "Movimiento MÁS",
+    title: "MÁS",
     links: [
       {
         href: site.movementInstagram,
         network: "Instagram",
-        label: `Instagram del Movimiento MÁS (${site.movementInstagramHandle})`,
+        label: `Instagram de MÁS (${site.movementInstagramHandle})`,
       },
       {
         href: site.movementTiktok,
         network: "TikTok",
-        label: `TikTok del Movimiento MÁS (${site.movementTiktokHandle})`,
+        label: `TikTok de MÁS (${site.movementTiktokHandle})`,
       },
     ],
   },
@@ -84,8 +84,7 @@ export function Footer() {
               className="h-10 w-auto brightness-0 invert"
             />
             <p className="mt-4 text-sm leading-relaxed text-white">
-              Transformamos tu compra en ayuda real. Parte de MÁS, un
-              movimiento cultural humanitario.
+              Transformamos tu compra en ayuda real. Parte de MÁS.
             </p>
             <p className="mt-4 font-serif text-2xl italic text-white">
               {site.tagline}
