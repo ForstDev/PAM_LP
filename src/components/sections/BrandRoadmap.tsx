@@ -114,7 +114,7 @@ export function BrandRoadmap() {
           </p>
         </div>
         <h3 className="mt-4 max-w-2xl font-serif text-2xl font-bold leading-tight text-foreground sm:text-3xl">
-          Empezamos en noviembre. Vamos por más.
+          Empezamos muy pronto.
         </h3>
         <p className="mt-3 max-w-2xl text-lg leading-relaxed text-foreground">
           En cada fase, el 100% de las ganancias está dirigido a ayudar.

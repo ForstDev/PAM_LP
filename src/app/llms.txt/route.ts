@@ -17,7 +17,7 @@ ${site.name} es un espacio digital y el proyecto benéfico motor de MÁS, un mov
 
 En cada fase, el 100% de las ganancias está dirigido a ayudar.
 
-### Fase 1, llega en noviembre
+### Fase 1, empezamos muy pronto
 
 - ${site.name} Delivery. Tu comida favorita de restaurantes aliados, hasta la puerta de tu casa.${shopSentence}
 - ${site.name} Supermarket. Tu supermercado virtual con productos de primera necesidad, como abarrotes, frutas y verduras, con nuestro propio delivery.
