@@ -279,7 +279,7 @@ export function MissionBoard() {
 
   return (
     <div>
-      {/* Paso 1: elegir un tema. Cuatro pestañas en vez de once elementos. */}
+      {/* Paso 1: elegir un tema. Cuatro pestañas en vez de doce elementos. */}
       <div
         role="tablist"
         aria-label="Temas de las misiones"

@@ -24,12 +24,12 @@ export type MissionGroup = {
   missionIds: string[];
 };
 
-// Las 11 misiones confirmadas por el cliente (Tablero Oficial de Misiones).
+// Las 12 misiones confirmadas por el cliente (Tablero Oficial de Misiones).
 // Cifras y fuentes copiadas tal cual del tablero. Fotos libres para uso
 // comercial, sin atribución obligatoria. Pexels: hambre 18477776, agua
 // 11612595, género 4834133, salud 37191914, Amazonía 33425565, animales
 // 30129027, paz 32034569. Unsplash: tecnología _7ceGXTAtyQ. Pobreza, acoso
-// escolar y salud mental: imágenes del cliente. Se agrupan en 4 temas para
+// escolar, salud mental y desastres naturales: imágenes del cliente. Se agrupan en 4 temas para
 // que nadie tenga que recorrer 11 elementos seguidos.
 export const missions: Mission[] = [
   {
@@ -183,6 +183,22 @@ export const missions: Mission[] = [
     source: "Minsa",
   },
   {
+    id: "desastres",
+    image: { src: "/misiones/desastres-lluvias.webp", alt: "Gotas de lluvia cayendo sobre el agua" },
+    name: "Desastres naturales",
+    title: "Prevención y respuesta ante el Fenómeno del Niño y los desastres naturales",
+    ods: "ODS 11, 13 y 1",
+    peru: "Ayuda humanitaria para familias damnificadas por lluvias, huaicos e inundaciones, y prevención en la costa norte.",
+    world: "Respuesta de emergencia y reconstrucción en comunidades golpeadas por desastres climáticos.",
+    color: "celeste",
+    stat: {
+      value: 9,
+      suffix: " millones",
+      label: "de peruanos viven en zonas con riesgo alto o muy alto de inundaciones este verano, de diciembre a febrero",
+    },
+    source: "Cenepred",
+  },
+  {
     id: "paz",
     image: { src: "/misiones/paz.webp", alt: "Paloma blanca entre otras palomas" },
     name: "Paz",
@@ -215,6 +231,6 @@ export const missions: Mission[] = [
 export const groups: MissionGroup[] = [
   { id: "personas", label: "Personas", missionIds: ["pobreza", "hambre", "agua", "genero"] },
   { id: "salud", label: "Salud y escuela", missionIds: ["salud", "escuelas", "mental"] },
-  { id: "planeta", label: "Planeta", missionIds: ["amazonia", "animales"] },
+  { id: "planeta", label: "Planeta", missionIds: ["amazonia", "animales", "desastres"] },
   { id: "futuro", label: "Paz y futuro", missionIds: ["paz", "tecnologia"] },
 ];
